@@ -136,10 +136,7 @@ $env:DASHSCOPE_API_KEY="你的_API_Key"
 - **大模型 / API**：通义千问 Qwen（`qwen-turbo` / `qwen-coder-plus`，DashScope）、CodeGeeX4、Qwen2.5-Coder
 - **模型推理**：`transformers`、`modelscope`（本地模型演示）
 - **数据与数据库**：`pandas`、`SQLAlchemy`、MySQL
-- **运行环境**：Jupyter Notebook
 
 ---
 
-## 说明
 
-本项目为「知乎大模型课程 · Text2SQL：自助式数据报表开发」的实战案例，数据均为虚构样例，仅用于学习与演示。
